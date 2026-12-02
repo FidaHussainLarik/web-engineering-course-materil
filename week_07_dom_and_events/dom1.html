@@ -1,23 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DOM (Document Object Model)</title>
-</head>
-<body>
+  </head>
+  <body>
     <h1 id="heading1">Fida Hussain Larik</h1>
-    <script>
-        function manipulate(){
-            // Access a paragraph Element
-            const myPara = document.getElementById("heading1"); // One of the most common way to 
-            //access the html element is by it's ID
 
-            // Change the content of the Element
-            myPara.innerHTML = "The text has been changed!";
-            myPara.setAttribute()
-        }
-        manipulate()
-    </script>    
-</body>
+    <button id="btn">Click me to change the content of Heading One 1️⃣</button>
+
+    <script>
+      const btn = document.getElementById("btn"); // Select the button by its ID
+
+      function manipulate() { 
+        const hOne = document.getElementById("heading1"); // Select the heading by its ID
+        hOne.textContent = "I have changed the text & applied color to it!"; // Change the heading text
+        hOne.style.color = "red"; // Change the text color to red
+      }
+
+      btn.addEventListener("click", manipulate()); // Run manipulate when button is clicked
+    </script>
+  </body>
 </html>
