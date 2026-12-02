@@ -1,0 +1,36 @@
+<!-- Accessing Elements using DOM -->
+ 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessing HTML element using DOM</title>
+  </head>
+  <body>
+    <h1><b>METHODS</b> to access HTML elements</h1>
+
+    <h2>There are four main methods to access HTML elements</h2>
+    <h2>Here they are</h2>
+    <button id="btn">Change the Headings</button>
+
+    <br />
+    <ol style="font-size: large">
+      <li>Accessing elements by (ID)</li>
+      <li>Accessing elements by (Class Name)</li>
+      <li>Accessing elements by (Tag Name)</li>
+      <li>Accessing elements by (CSS Selector)</li>
+    </ol>
+
+    <script>
+      const btn = document.getElementById("btn");
+      function change() {
+        console.log("This is a function for updating HTML")
+        const head2 = document.querySelectorAll("h2");
+        head2[0].innerHTML = "One";
+        head2[1].innerHTML = "Two";
+      }
+      btn.addEventListener("click", change);
+    </script>
+  </body>
+</html>
