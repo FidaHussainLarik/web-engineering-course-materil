@@ -1,7 +1,7 @@
-console.log("HTML is now connected with Javasccript")
-alert("This is a alert message")
+//  get element you want to set/get attributes of
+link = document.getElementById('myLink')
+console.log(link.getAttribute('href'))
 
-// console.log(window) // Object created by the web browser
-window.console.log("Hello Fida Hussain Larik")
-console.dir(document.body)
-console.log(document.body.style.backgroundColor = 'yellow')
+link.setAttribute("href","https://www.iba-suk.edu.pk/")
+
+link.removeAttribute('target')
