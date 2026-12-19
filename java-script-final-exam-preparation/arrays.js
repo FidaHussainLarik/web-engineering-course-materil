@@ -1,14 +1,30 @@
-let arr = [1,2,3]
+let fruits = ["Apple", "Mango", "Banana"];
 
-console.log("Array: ",arr);
-// Add values at the end
-arr.push("push always insert at the end")
-arr.unshift('Add at the beginning') // add at the beggining
-console.log(arr);
+console.log(fruits);
 
-let removed_val = arr.shift()
-console.log('first removed:  [',removed_val,']');
+// add element at the end
+fruits.unshift('Pine apple🍍')
+fruits.push("🍇")
 
-// console.log(typeof removed_val);
-end_val = arr.pop()
-console.log("last removed: [",end_val,']');
+console.log(fruits);
+
+
+// console.log(typeof fruits[fruits.length-1]);
+
+// add elements at beggining
+fruits.unshift(10)
+console.log(fruits);
+// console.log(typeof fruits[0]);
+
+let are_healthy = true
+
+// add elements at beggining
+fruits.unshift(are_healthy)
+console.log(fruits);
+// console.log(typeof fruits[0]);
+
+
+
+// Remove elements from start
+fruits.shift()
+console.log(fruits);
